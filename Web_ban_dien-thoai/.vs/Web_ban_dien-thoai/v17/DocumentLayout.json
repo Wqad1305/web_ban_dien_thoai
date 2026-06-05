@@ -1,0 +1,37 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\HOANG\\OneDrive\\Desktop\\web_ban_dien_thoai\\Web_ban_dien-thoai\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{88CAF2FE-54A0-4330-A30C-59A11F736E0F}|Web_ban_dien-thoai.csproj|c:\\users\\hoang\\onedrive\\desktop\\web_ban_dien_thoai\\web_ban_dien-thoai\\n47\\chitietsamsung.html||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{88CAF2FE-54A0-4330-A30C-59A11F736E0F}|Web_ban_dien-thoai.csproj|solutionrelative:n47\\chitietsamsung.html||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "ChitietSamSung.html",
+              "DocumentMoniker": "C:\\Users\\HOANG\\OneDrive\\Desktop\\web_ban_dien_thoai\\Web_ban_dien-thoai\\N47\\ChitietSamSung.html",
+              "RelativeDocumentMoniker": "N47\\ChitietSamSung.html",
+              "ToolTip": "C:\\Users\\HOANG\\OneDrive\\Desktop\\web_ban_dien_thoai\\Web_ban_dien-thoai\\N47\\ChitietSamSung.html",
+              "RelativeToolTip": "N47\\ChitietSamSung.html",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAADAAAAAHAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001512|",
+              "WhenOpened": "2026-06-05T15:24:05.059Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
